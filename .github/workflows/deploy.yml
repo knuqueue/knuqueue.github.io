@@ -62,8 +62,9 @@ permissions:
 
 jobs:
   deploy:
+    # ubuntu-latest(26.04)에는 Ruby 3.3.5 빌드가 없어 24.04로 고정
     # available images: https://github.com/actions/runner-images#available-images
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout 🛎️
         uses: actions/checkout@v7
