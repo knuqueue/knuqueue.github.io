@@ -1,0 +1,23 @@
+/* 사이트 전용 스타일. 테마 스타일보다 나중에 불러오므로 여기 적은 값이 우선합니다. */
+
+/* 글꼴: 이전 홈페이지와 동일 (Google Fonts 주소는 _config.yml 의 google_fonts) */
+body {
+  font-family: Calibri, Carlito, "Segoe UI", "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 700;
+}
+
+/* 공사 중 안내 (_config.yml 의 under_construction) */
+.construction-notice {
+  margin-bottom: 2rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--global-divider-color);
+  border-left: 4px solid #f5c518;
+  border-radius: 4px;
+}
