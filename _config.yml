@@ -11,6 +11,10 @@ description: System Analysis & Modeling Lab, Department of Industrial Engineerin
 footer_text: >
   System Analysis &amp; Modeling Lab · Department of Industrial Engineering, Kangwon National University.
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a>.
+# 공사 중 안내. 작업이 끝나면 enabled 를 false 로 바꾸면 모든 페이지에서 사라집니다.
+under_construction:
+  enabled: true
+  message: "🚧 Under construction: 홈페이지를 개편하고 있습니다. 일부 내용은 최신이 아닐 수 있습니다."
 keywords: simulation, queueing theory, production systems, simulation-based optimization, Kangwon National University
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 📈 # the emoji used as the favicon
@@ -534,7 +538,7 @@ third_party_libraries:
     version: "5.5.0"
   google_fonts:
     url:
-      fonts: "https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&display=swap"
+      fonts: "https://fonts.googleapis.com/css?family=Carlito:400,400i,700|Noto+Sans+KR:400,700|Material+Icons&display=swap"
   highlightjs:
     integrity:
       css:
