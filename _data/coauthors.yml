@@ -1,0 +1,5 @@
+# 공저자 링크 (선택). 예:
+# "kim":
+#   - firstname: ["Haejoong", "H."]
+#     url: https://example.com
+{}

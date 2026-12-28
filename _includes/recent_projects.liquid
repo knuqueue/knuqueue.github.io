@@ -1,0 +1,5 @@
+<ul>
+  {% for p in site.data.recent_projects %}
+    <li>{{ p.title }}, <em>{{ p.sponsor }}</em>, {{ p.period }}</li>
+  {% endfor %}
+</ul>
