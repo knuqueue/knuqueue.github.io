@@ -16,6 +16,8 @@ System Analysis & Modeling Lab, Department of Industrial Engineering, Kangwon Na
 | 강의 추가 | `_teachings/` 에 파일 추가 후 `_pages/courses.md` 가 자동 표시 |
 | 사진, 이미지 | `assets/img/` 에 넣기 |
 | 사이트 제목, 푸터, 설정 | `_config.yml` |
+| 공사 중 안내 끄기 | `_config.yml` 의 `under_construction` → `enabled: false` |
+| 글꼴, 색 등 스타일 | `assets/css/custom.css` |
 | 새 페이지 | `_pages/` 에 `.md` 파일 생성 (`nav: true`, `nav_order: 숫자` 로 메뉴 위치 지정) |
 
 GitHub 웹에서 파일을 열어 연필 아이콘으로 수정하고 커밋하면 자동 배포됩니다. (약 4~5분)
