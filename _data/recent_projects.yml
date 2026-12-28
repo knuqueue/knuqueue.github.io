@@ -1,0 +1,20 @@
+# 홈과 Research 페이지에 표시되는 최근 과제 목록 (위에서부터 순서대로 표시)
+# 새 과제는 맨 위에 항목을 추가하세요.
+- title: A customer-centric analysis and evaluation of queueing systems
+  sponsor: National Research Foundation of Korea
+  period: 2017~2023
+- title: 최적화 기반 OHT Rail 설계 기술 개발 (Development of the optimization-based design process for OHT rail layout)
+  sponsor: Samsung Electronics
+  period: "2020"
+- title: 물류시스템 기획 Capa 검증 시뮬레이터 개발 (Development of the capacity-simulator for the AMHS)
+  sponsor: Samsung Electronics
+  period: "2019"
+- title: 물류시스템 유량분석 시뮬레이터 개발 (Development of a simulator for material flows in semiconductor FABs)
+  sponsor: Samsung Electronics
+  period: "2018"
+- title: 반도체 FAB Lifter 반송 효율화
+  sponsor: SK C&C
+  period: "2021"
+- title: 석산현장 시뮬레이션 분석 및 시뮬레이터 개발
+  sponsor: HD현대사이트솔루션
+  period: 2024~2026
